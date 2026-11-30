@@ -17,7 +17,7 @@
 - 適格請求書 / 支払い明細書 / 返金明細書 を取得
 - 適格請求書の発行者ごとにファイルを分割
 - 適格請求書のファイル名を変更([電子帳簿保存法の検索要件を満たすための簡易な方法に対応](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/tokusetsu/pdf/0023006-085_01.pdf))
-### 楽天市場 (beta版)
+### 楽天市場
 - 領収書を取得
 - 領収書のファイル名を変更([電子帳簿保存法の検索要件を満たすための簡易な方法に対応](https://www.nta.go.jp/law/joho-zeikaishaku/sonota/jirei/tokusetsu/pdf/0023006-085_01.pdf))
 ### Yahoo!かんたん決済

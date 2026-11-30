@@ -285,7 +285,7 @@ def collect_receipt_url(d, p, rl):
     url = d.current_url
     logger.info(f'{d.title} {url}')
     wait_for_document_complete(d)
-    for i in range(9, 19):
+    for i in range(9, 21):
         try:
             r = get_order_data(p, d, i)
             if validate_order(p, r):

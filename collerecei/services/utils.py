@@ -7,10 +7,11 @@ from platform import system
 # from helium import set_driver, kill_browser
 from helium import *
 from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.remote.webelement import WebElement
 import requests
 
-from pselenium import TimeoutException, Options, ChromePlus, Service, get_download_dir
+from pselenium import TimeoutException, ChromePlus, Service, get_download_dir
 
 DEBUG = False
 
